@@ -1,0 +1,85 @@
+
+        :root {
+            --primary-color: #1e3a8a;
+            --accent-color: #3b82f6;
+            --bg-color: #f1f5f9;
+            --text-color: #1f2937;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            background-color: var(--bg-color);
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Sidebar Style */
+        .sidebar {
+            width: 260px; /* diperlebar */
+            background-color: white;
+            border-right: 1px solid #dee2e6;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+        }
+
+        .sidebar-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar-header i {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .sidebar-header .username {
+            font-weight: bold;
+            margin-top: 5px;
+            font-size: 1rem;
+        }
+
+        .sidebar-header .role {
+            font-size: 0.875rem;
+            color: gray;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 12px 16px;
+            color: var(--text-color);
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.2s;
+        }
+
+        .sidebar a:hover {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+
+        .content {
+            flex-grow: 1;
+            padding: 40px;
+        }
+
+        .table {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        .table th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #2563eb;
+        }
